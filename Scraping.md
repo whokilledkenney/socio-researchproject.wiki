@@ -2,6 +2,7 @@
 * [How to Use Chrome Scraper](https://www.promptcloud.com/blog/how-to-scrape-data-with-web-scraper-chrome)
 * [How to Scrape a Site (Webscraper)](http://webscraper.io/documentation#scraping-a-site)
 * [Visual scraping using browser extensions](https://data-lessons.github.io/library-webscraping/03-visual-scraping/)
+* [Dealing w/ Selectors](https://github.com/martinsbalodis/web-scraper-chrome-extension/tree/master/docs)
 
 ## Guide
 
