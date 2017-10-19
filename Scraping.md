@@ -3,6 +3,9 @@
 * [How to Scrape a Site (Webscraper)](http://webscraper.io/documentation#scraping-a-site)
 
 ## Guide
+
+**HOW TO OPEN WEBSCRAPER**
+
 1. Click the three dots button on top right of Chrome browser.
 2. Go to "More Tools"
 3. Click "Developer Tools" 
