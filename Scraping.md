@@ -19,7 +19,3 @@ _Shortcut: **command + option + I**_
 3. Click "Web Scraper" 
 4. Select "Create new sitemap"
 5. Name your sitemap and give the start URL -> you'll get a selector called _**_root**_ (represents your starting URL)
-
-**UNDERSTANDING SELECTORS**
-* the _root is the parent of the selectors
-* selectors form a tree structure: i.e. you have your _root, which is the parent of _Selector1, which is a link from that starting article or page -> for each _Selector1, a set of _Selector2 which are extracted elements from the _Selector1 link 
